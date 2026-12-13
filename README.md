@@ -95,7 +95,8 @@ Thus, the program was implemented and executed successfully, and the required ou
 
 # Output:
 
-img width="480" height="573" alt="Screenshot 2026-12-13 155738" src="https://github.com/user-attachments/assets/06894142-33ce-4083-8e83-5f9d891e474d" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/64d9e69c-43f1-460f-ad59-35b49499769a" />
+
 
 # Result: 
 
