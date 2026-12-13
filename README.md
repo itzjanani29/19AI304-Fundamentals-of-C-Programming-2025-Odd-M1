@@ -4,7 +4,7 @@
 ## 2. Implementation of different categories of operators.
 # Ex.No:1
   Build a C program to demonstrate the usage of different types of literals: integer, float, character, and string.  
-# Date : 
+# Date : 7/9/2026
 # Aim:
 To build a C program that prints integer, float,character, and string literals on the console using the printf() function.
 # Algorithm:
@@ -41,7 +41,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-1- Module 1 - FoC
 # Ex.No:2
   Build a C program to display the value of a macro constant and a constant variable.
-# Date : 
+# Date : 7/9/2026
 # Aim:
   To build a C program that demonstrates the use of macro constants and constant variables.
 # Algorithm:
@@ -63,7 +63,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+<img width="701" height="594" alt="Screenshot 2026-12-13 155418" src="https://github.com/user-attachments/assets/3cae8205-2511-4108-8a17-b330197d821a" />
+
 # Output:
+<img width="402" height="559" alt="Screenshot 2026-12-13 155337" src="https://github.com/user-attachments/assets/2a99dcad-1596-4db3-a847-1bc57d7afa9d" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -72,7 +76,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-1- Module 1 - FoC
 # Ex.No:3
   Build a C program to demonstrate the use of different data types such as int, float, double, and char, and display their values using printf().
-# Date : 
+# Date : 7/9/2026
 # Aim:
   To build a C program that declares variables of various data types—integer, float, double, and character—initializes them, and prints their values on the screen.
 # Algorithm:
@@ -87,14 +91,19 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+<img width="584" height="543" alt="Screenshot 2026-12-13 155642" src="https://github.com/user-attachments/assets/ec10e077-0daf-4cbf-91fd-adca3b1e0ed7" />
+
 # Output:
+
+img width="480" height="573" alt="Screenshot 2026-12-13 155738" src="https://github.com/user-attachments/assets/06894142-33ce-4083-8e83-5f9d891e474d" />
+
 # Result: 
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
 # IAPR-1- Module 1 - FoC
 # Ex.No:4
   Build a C program to perform arithmetic and bitwise operations on two integers entered by the user. The program should display: Arithmetic operations: addition, subtraction, multiplication, division, and remainder. Bitwise operations: AND, OR, XOR, left shift, right shift, and NOT.
-# Date : 
+# Date : 7/9/2026
 # Aim:
   To build a C program that takes two integers as input and demonstrates the arithmetic and bitwise operations, displaying the results of each operation.
 # Algorithm:
@@ -126,7 +135,13 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+
+<img width="888" height="658" alt="image" src="https://github.com/user-attachments/assets/b28bec4c-ec9f-4672-88ee-98c83d113b61" />
+
 # Output:
+
+<img width="366" height="561" alt="image" src="https://github.com/user-attachments/assets/5420d4a7-16b2-4b11-8922-63214a790d81" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -135,7 +150,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 # IAPR-1- Module 1 - FoC
 # Ex.No:5
   Develop a C program to check whether a given character is a vowel, consonant, digit, or special symbol using the ternary operator.
-# Date : 
+# Date : 7/9/2026
 # Aim:
   To develop and implement a C program that classifies a character as a vowel, consonant, digit, or special symbol using the ternary operator.
 # Algorithm:
@@ -171,7 +186,13 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+
+<img width="877" height="617" alt="image" src="https://github.com/user-attachments/assets/240e3291-bdd9-4d11-b947-8ce2918540a1" />
+
 # Output:
+
+<img width="376" height="256" alt="image" src="https://github.com/user-attachments/assets/d04ece62-3408-4e67-8b72-49442d6d55f3" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
